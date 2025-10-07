@@ -1,0 +1,56 @@
+{
+  "name": "claudy",
+  "version": "1.0.0",
+  "description": "AI-powered CLI assistant for development tasks",
+  "main": "dist/index.js",
+  "bin": {
+    "claudy": "./bin/claudy.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node bin/claudy.js",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "assistant",
+    "development",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "dependencies": {
+    "@ai-sdk/anthropic": "^2.0.44",
+    "@ai-sdk/openai": "^2.0.44",
+    "@types/sqlite3": "^5.1.0",
+    "ai": "^5.0.60",
+    "boxen": "^8.0.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.1",
+    "figlet": "^1.9.3",
+    "fs-extra": "^11.3.2",
+    "graphviz": "^0.0.9",
+    "ink": "^6.3.1",
+    "inquirer": "^12.9.6",
+    "natural": "^8.1.0",
+    "node-pty": "^1.0.0",
+    "ora": "^9.0.0",
+    "react": "^19.2.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^24.7.0",
+    "@types/react": "^19.2.2",
+    "@types/uuid": "^11.0.0",
+    "typescript": "^5.9.3"
+  }
+}
